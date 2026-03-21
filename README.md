@@ -1,2 +1,3 @@
-# smart-docs-site-leag
-Automated issue comment bot repository
+# Smart Docs Site Leag
+
+Automated issue comment bot repository.
